@@ -1,0 +1,33 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#F7F9FC' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 18, background: '#1E4FA8' }} />
+
+  <Box style={{ width: '100%', height: 68, justifyContent: 'center' }}>
+    <Text style={{ fontSize: 42, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.2 }}>3  My Strategy</Text>
+  </Box>
+  <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginBottom: 18 }} />
+
+  <Box style={{ width: '100%', height: 400, flexDirection: 'row', gap: 10, alignItems: 'stretch' }}>
+    <Box style={{ flex: 1, padding: 20, background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 8, justifyContent: 'center', gap: 24 }}>
+      <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#0E3F8C' }}>1  Knowledge</Text>
+      <Text style={{ fontSize: 26, color: '#1A2230', lineHeight: 1.45 }}>Programming, algorithms, data structures, computer principles</Text>
+    </Box>
+    <Box style={{ width: 40, justifyContent: 'center', alignItems: 'center' }}>
+      <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1E4FA8' }}>→</Text>
+    </Box>
+    <Box style={{ flex: 1, padding: 20, background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 8, justifyContent: 'center', gap: 24 }}>
+      <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#0E3F8C' }}>2  AI assistant</Text>
+      <Text style={{ fontSize: 26, color: '#1A2230', lineHeight: 1.45 }}>Use AI tools, but always check and understand the output</Text>
+    </Box>
+    <Box style={{ width: 40, justifyContent: 'center', alignItems: 'center' }}>
+      <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1E4FA8' }}>→</Text>
+    </Box>
+    <Box style={{ flex: 1, padding: 20, background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 8, justifyContent: 'center', gap: 24 }}>
+      <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#0E3F8C' }}>3  People skills</Text>
+      <Text style={{ fontSize: 26, color: '#1A2230', lineHeight: 1.45 }}>Communication, teamwork and basic product sense</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ width: '100%', height: 72, marginTop: 18, padding: 16, background: '#E8EFF8', borderRadius: 8, justifyContent: 'center' }}>
+    <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#0E3F8C' }}>Next term → real projects + related courses</Text>
+  </Box>
+</Slide>

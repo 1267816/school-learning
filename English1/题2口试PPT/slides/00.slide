@@ -1,0 +1,12 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FFFFFF' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 18, background: '#1E4FA8' }} />
+
+  <Box style={{ width: '100%', height: 600, justifyContent: 'center', alignItems: 'center', gap: 32 }}>
+    <Text style={{ fontSize: 72, fontWeight: 'bold', color: '#1E4FA8', textAlign: 'center', lineHeight: 1.2 }}>大学英语中级口试</Text>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0E3F8C', textAlign: 'center', lineHeight: 1.3 }}>Prompt 2  Individual Presentation</Text>
+    <Text style={{ fontSize: 28, color: '#4A5568', textAlign: 'center', lineHeight: 1.4 }}>Planning My Studies and Career in an Age of Economic Change and AI</Text>
+    <Box style={{ width: 560, height: 68, padding: 16, border: '2px solid #1E4FA8', borderRadius: 8, justifyContent: 'center', alignItems: 'center', marginTop: 28 }}>
+      <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#0E3F8C', textAlign: 'center' }}>姓名：</Text>
+    </Box>
+  </Box>
+</Slide>

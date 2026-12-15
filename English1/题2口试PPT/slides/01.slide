@@ -1,0 +1,27 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#F7F9FC' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 18, background: '#1E4FA8' }} />
+
+  <Box style={{ width: '100%', height: 68, justifyContent: 'center' }}>
+    <Text style={{ fontSize: 42, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.2 }}>1  New Challenges</Text>
+  </Box>
+  <Box style={{ width: '100%', height: 1, background: '#D6DCE5', marginBottom: 18 }} />
+
+  <Box style={{ width: '100%', height: 400, flexDirection: 'row', gap: 20 }}>
+    <Box style={{ flex: 1, padding: 24, background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 8, justifyContent: 'center', gap: 24 }}>
+      <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#0E3F8C' }}>AI agents</Text>
+      <Text style={{ fontSize: 28, color: '#1A2230', lineHeight: 1.5 }}>Routine coding can now be done by AI.</Text>
+    </Box>
+    <Box style={{ flex: 1, padding: 24, background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 8, justifyContent: 'center', gap: 24 }}>
+      <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#0E3F8C' }}>Fewer junior roles</Text>
+      <Text style={{ fontSize: 28, color: '#1A2230', lineHeight: 1.5 }}>Companies hire fewer entry-level developers.</Text>
+    </Box>
+    <Box style={{ flex: 1, padding: 24, background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 8, justifyContent: 'center', gap: 24 }}>
+      <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#0E3F8C' }}>Value shift</Text>
+      <Text style={{ fontSize: 28, color: '#1A2230', lineHeight: 1.5 }}>Immediate business value matters more.</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ width: '100%', height: 72, marginTop: 18, padding: 16, background: '#E8EFF8', borderRadius: 8, justifyContent: 'center' }}>
+    <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#0E3F8C' }}>Knowing a programming language or a few is no longer enough.</Text>
+  </Box>
+</Slide>
