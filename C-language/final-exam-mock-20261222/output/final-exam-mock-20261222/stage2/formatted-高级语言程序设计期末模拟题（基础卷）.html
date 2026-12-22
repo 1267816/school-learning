@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="docx-page-size" content="A4">
+<title>高级语言程序设计期末模拟题（基础卷）</title>
+<style>:root {
+  --ff-body: "SimSun", serif;
+  --ff-en: "Times New Roman", "SimSun", serif;
+  --ff-mono: Consolas, monospace;
+  --fs-body: 12pt; --fs-h1: 18pt; --fs-h2: 16pt; --fs-h3: 14pt; --fs-h4: 12pt; --fs-code: 10.5pt;
+  --fw-bold: 700; --color-text: #000000; --color-bg: #FFFFFF;
+  --spacing-tight: 0.2em; --indent-body: 2em; --indent-none: 0;
+  --margin-page: 2.2cm; --page-content-width: 15.6cm;
+  --align-center: center; --align-left: left; --border-none: none;
+}
+@page { margin: var(--margin-page); }
+body { font-family: var(--ff-body); font-size: var(--fs-body); color: var(--color-text); background-color: var(--color-bg); max-width: var(--page-content-width); margin-left: auto; margin-right: auto; }
+h1,h2,h3,h4 { font-family: var(--ff-body); color: var(--color-text); font-weight: var(--fw-bold); text-align: var(--align-left); }
+h1 { font-size: var(--fs-h1); text-align: var(--align-center); }
+h2 { font-size: var(--fs-h2); text-align: var(--align-left); }
+h3 { font-size: var(--fs-h3); text-align: var(--align-left); }
+h4 { font-size: var(--fs-h4); text-align: var(--align-left); }
+p { font-family: var(--ff-body); font-size: var(--fs-body); color: var(--color-text); background-color: var(--color-bg); text-indent: var(--indent-body); margin-top: var(--spacing-tight); margin-bottom: var(--spacing-tight); }
+p.q,p.opt,p.ans { text-indent: var(--indent-none); }
+.en { font-family: var(--ff-en); }
+pre { font-family: var(--ff-mono); font-size: var(--fs-code); color: var(--color-text); background-color: var(--color-bg); border: var(--border-none); text-indent: var(--indent-none); margin-top: var(--spacing-tight); margin-bottom: var(--spacing-tight); }
+code { font-family: var(--ff-mono); font-size: var(--fs-code); color: var(--color-text); background-color: var(--color-bg); }
+</style>
+</head>
+<body>
+<h1 id="sec-1">高级语言程序设计期末模拟题（基础卷）</h1><h3 id="sec-2">一、单项选择题（每小题 <span class="en">2</span> 分，共 <span class="en">15</span> 小题，共 <span class="en">30</span> 分）</h3><p class="q"><span class="en">1.</span> 若有 <span class="en">int</span> <span class="en">a=3,b=4;</span> 执行 <span class="en">a=a+b;</span> <span class="en">b=a-b;</span> <span class="en">a=a-b;</span> 后 <span class="en">a</span>、<span class="en">b</span> 的值分别是<span class="en">__________</span>。</p><p class="opt"><span class="en">A</span>）<span class="en">3,4</span>    <span class="en">B</span>）<span class="en">4,3</span>    <span class="en">C</span>）<span class="en">7,3</span>    <span class="en">D</span>）<span class="en">4,7</span></p><p class="q"><span class="en">2.</span> 表达式 <span class="en">!5</span> <span class="en">||</span> <span class="en">3&gt;2</span> <span class="en">&amp;&amp;</span> <span class="en">0</span> 的值是<span class="en">__________</span>。</p><p class="opt"><span class="en">A</span>）<span class="en">0</span>    <span class="en">B</span>）<span class="en">1</span>    <span class="en">C</span>）<span class="en">2</span>    <span class="en">D</span>）<span class="en">3</span></p><p class="q"><span class="en">3.</span> 设 <span class="en">int</span> <span class="en">a=1,b=2;</span> 执行 <span class="en">if(a&gt;b</span> <span class="en">&amp;&amp;</span> <span class="en">(a=5))</span> <span class="en">a++;</span> 后 <span class="en">a</span> 的值是<span class="en">__________</span>。</p><p class="opt"><span class="en">A</span>）<span class="en">1</span>    <span class="en">B</span>）<span class="en">2</span>    <span class="en">C</span>）<span class="en">5</span>    <span class="en">D</span>）<span class="en">6</span></p><p class="q"><span class="en">4.</span> 表达式 <span class="en">'B'-'A'+'0'</span> 按字符输出的结果是<span class="en">__________</span>。</p><p class="opt"><span class="en">A</span>）<span class="en">'0'</span>    <span class="en">B</span>）<span class="en">'1'</span>    <span class="en">C</span>）<span class="en">'B'</span>    <span class="en">D</span>）<span class="en">'A'</span></p><p class="q"><span class="en">5.</span> 若有 <span class="en">int</span> <span class="en">a[4]={1,2};</span> <span class="en">a[2]+=a[1];</span> 则 <span class="en">a[2]</span> 的值是<span class="en">__________</span>。</p><p class="opt"><span class="en">A</span>）<span class="en">2</span>    <span class="en">B</span>）<span class="en">3</span>    <span class="en">C</span>）<span class="en">4</span>    <span class="en">D</span>）<span class="en">5</span></p><p class="q"><span class="en">6.</span> 若有 <span class="en">int</span> <span class="en">a[2][3]={{1,2},{3,4}};</span> 则 <span class="en">a[1][1]</span> 的值是<span class="en">__________</span>。</p><p class="opt"><span class="en">A</span>）<span class="en">2</span>    <span class="en">B</span>）<span class="en">3</span>    <span class="en">C</span>）<span class="en">4</span>    <span class="en">D</span>）<span class="en">0</span></p><p class="q"><span class="en">7.</span> 若有 <span class="en">char</span> <span class="en">s[]="hello";</span> 则 <span class="en">strlen(s)</span> 与 <span class="en">sizeof(s)</span> 的值分别是<span class="en">__________</span>。</p><p class="opt"><span class="en">A</span>）<span class="en">5,5</span>    <span class="en">B</span>）<span class="en">5,6</span>    <span class="en">C</span>）<span class="en">6,5</span>    <span class="en">D</span>）<span class="en">6,6</span></p><p class="q"><span class="en">8.</span> 递归函数 <span class="en">f(1)=1</span>，<span class="en">f(n)=n+f(n-1)</span>，则 <span class="en">f(4)</span> 的值是<span class="en">__________</span>。</p><p class="opt"><span class="en">A</span>）<span class="en">4</span>    <span class="en">B</span>）<span class="en">6</span>    <span class="en">C</span>）<span class="en">10</span>    <span class="en">D</span>）<span class="en">15</span></p><p class="q"><span class="en">9.</span> 若有 <span class="en">int</span> <span class="en">a[3]={1,2,3},*p=a;</span> 执行 <span class="en">p++;</span> 后 <span class="en">*p</span> 的值是<span class="en">__________</span>。</p><p class="opt"><span class="en">A</span>）<span class="en">1</span>    <span class="en">B</span>）<span class="en">2</span>    <span class="en">C</span>）<span class="en">3</span>    <span class="en">D</span>）不确定</p><p class="q"><span class="en">10.</span> 关于 <span class="en">auto</span> 局部变量，正确的是<span class="en">__________</span>。</p><p class="opt"><span class="en">A</span>）未初始化时值为 <span class="en">0</span></p><p class="opt"><span class="en">B</span>）未初始化时值不确定</p><p class="opt"><span class="en">C</span>）定义在静态存储区</p><p class="opt"><span class="en">D</span>）生命周期贯穿整个程序</p><p class="q"><span class="en">11.</span> 若有 <span class="en">#define</span> <span class="en">M(a,b)</span> <span class="en">a*b</span>，则表达式 <span class="en">M(1+2,3)</span> 的值是<span class="en">__________</span>。</p><p class="opt"><span class="en">A</span>）<span class="en">9</span>    <span class="en">B</span>）<span class="en">7</span>    <span class="en">C</span>）<span class="en">6</span>    <span class="en">D</span>）<span class="en">12</span></p><p class="q"><span class="en">12.</span> <span class="en">printf("%5.2f",3.14159)</span> 的输出是<span class="en">__________</span>。</p><p class="opt"><span class="en">A</span>）<span class="en">3.14</span>    <span class="en">B</span>）前面带空格的 <span class="en">3.14</span>    <span class="en">C</span>）<span class="en">3.14159</span>    <span class="en">D</span>）<span class="en">3.14000</span></p><p class="q"><span class="en">13.</span> 在 <span class="en">while((c=getchar())!='\n')</span> 中，循环继续的条件是<span class="en">__________</span>。</p><p class="opt"><span class="en">A</span>）读到换行符    <span class="en">B</span>）读到的字符不是换行符    <span class="en">C</span>）文件结束    <span class="en">D</span>）读到空格</p><p class="q"><span class="en">14.</span> 若有 <span class="en">int</span> <span class="en">a[5],*p=a;</span> 则 <span class="en">p+2</span> 指向<span class="en">__________</span>。</p><p class="opt"><span class="en">A</span>）<span class="en">a[0]</span>    <span class="en">B</span>）<span class="en">a[1]</span>    <span class="en">C</span>）<span class="en">a[2]</span>    <span class="en">D</span>）<span class="en">a[5]</span></p><p class="q"><span class="en">15.</span> 关于函数返回值，正确的是<span class="en">__________</span>。</p><p class="opt"><span class="en">A</span>）所有函数都必须返回值</p><p class="opt"><span class="en">B</span>）<span class="en">void</span> 函数不能写 <span class="en">return</span> 语句</p><p class="opt"><span class="en">C</span>）函数返回值类型由定义时指定</p><p class="opt"><span class="en">D</span>）<span class="en">return</span> 语句只能出现在 <span class="en">main</span> 中</p><h3 id="sec-3">二、判断对错题（每小题 <span class="en">1</span> 分，共 <span class="en">10</span> 小题，共 <span class="en">10</span> 分）</h3><p class="q"><span class="en">1.</span> 表达式 <span class="en">a++</span> 与 <span class="en">++a</span> 作为独立语句时效果相同。（      ）</p><p class="q"><span class="en">2.</span> 关系表达式 <span class="en">5&gt;3&gt;2</span> 的值为 <span class="en">1</span>。（      ）</p><p class="q"><span class="en">3.</span> 数组下标越界在编译时一定报错。（      ）</p><p class="q"><span class="en">4.</span> 字符串常量的内容不能被修改。（      ）</p><p class="q"><span class="en">5.</span> 函数可以没有返回值，此时应定义为 <span class="en">void</span> 类型。（      ）</p><p class="q"><span class="en">6.</span> 局部变量未初始化时其值是确定的。（      ）</p><p class="q"><span class="en">7.</span> 同类型结构体变量之间可以用 <span class="en">=</span> 赋值。（      ）</p><p class="q"><span class="en">8.</span> 预处理命令在编译前由预处理程序处理。（      ）</p><p class="q"><span class="en">9.</span> 指针变量可以进行自增运算。（      ）</p><p class="q"><span class="en">10.</span> <span class="en">scanf</span> 用 <span class="en">%s</span> 输入字符串时会自动跳过前导空白字符。（      ）</p><h3 id="sec-4">三、填空题（每空 <span class="en">1</span> 分，共 <span class="en">10</span> 小题，共 <span class="en">10</span> 分）</h3><p class="q"><span class="en">1.</span> 表达式 <span class="en">5&gt;3&gt;2</span> 的值是 <span class="en">__________</span>。</p><p class="q"><span class="en">2.</span> 字符 <span class="en">'a'</span> 的 <span class="en">ASCII</span> 码是 <span class="en">__________</span>。</p><p class="q"><span class="en">3.</span> 数组 <span class="en">int</span> <span class="en">a[3];</span> 首元素的地址表达式是 <span class="en">__________</span>。</p><p class="q"><span class="en">4.</span> <span class="en">strlen("A\0B")</span> 的值是 <span class="en">__________</span>。</p><p class="q"><span class="en">5.</span> 与 <span class="en">!(x&gt;0)</span> 等价的关系表达式是 <span class="en">__________</span>。</p><p class="q"><span class="en">6.</span> 函数需要“返回”多个结果时，通常通过 <span class="en">__________</span> 实现。</p><p class="q"><span class="en">7.</span> 若有 <span class="en">int</span> <span class="en">a[5],*p=a;</span> 则 <span class="en">p+2</span> 指向元素 <span class="en">__________</span>。</p><p class="q"><span class="en">8.</span> 若有 <span class="en">int</span> <span class="en">a=3;</span> 则表达式 <span class="en">&amp;a</span> 的结果是 <span class="en">__________</span>。</p><p class="q"><span class="en">9.</span> 结构体普通变量用 <span class="en">__________</span> 访问成员，结构体指针用 <span class="en">-&gt;</span> 访问成员。</p><p class="q"><span class="en">10.</span> 宏定义中给参数和整个表达式加括号，是为了 <span class="en">__________</span>。</p><h3 id="sec-5">四、程序运行结果题（每小题 <span class="en">4</span> 分，共 <span class="en">8</span> 小题，共 <span class="en">32</span> 分）</h3><p class="q"><span class="en">1.</span> 写出下面程序的运行结果。</p><pre><code>#include &lt;stdio.h&gt;
+int main(void)
+{
+    int a=3, b=4;
+    a=a+b;
+    b=a-b;
+    a=a-b;
+    printf("%d %d\n", a, b);
+    return 0;
+}</code></pre><p class="q"><span class="en">2.</span> 写出下面程序的运行结果。</p><pre><code>#include &lt;stdio.h&gt;
+int main(void)
+{
+    int x=1, y=2;
+    if (x++ &gt; y || ++y) x+=y;
+    printf("%d %d\n", x, y);
+    return 0;
+}</code></pre><p class="q"><span class="en">3.</span> 写出下面程序的运行结果。</p><pre><code>#include &lt;stdio.h&gt;
+int main(void)
+{
+    char c='A';
+    printf("%c\n", c+32);
+    return 0;
+}</code></pre><p class="q"><span class="en">4.</span> 写出下面程序的运行结果。</p><pre><code>#include &lt;stdio.h&gt;
+int main(void)
+{
+    int a[4]={1,2};
+    a[2]=a[0]+a[1];
+    a[3]=a[2]*2;
+    printf("%d %d %d %d\n", a[0],a[1],a[2],a[3]);
+    return 0;
+}</code></pre><p class="q"><span class="en">5.</span> 写出下面程序的运行结果。</p><pre><code>#include &lt;stdio.h&gt;
+int f(int n)
+{
+    if (n&lt;=1) return 1;
+    return n+f(n-1);
+}
+int main(void)
+{
+    printf("%d\n", f(4));
+    return 0;
+}</code></pre><p class="q"><span class="en">6.</span> 写出下面程序的运行结果。</p><pre><code>#include &lt;stdio.h&gt;
+int main(void)
+{
+    int a[3]={1,2,3}, *p=a;
+    printf("%d\n", *(p+1));
+    return 0;
+}</code></pre><p class="q"><span class="en">7.</span> 写出下面程序的运行结果。</p><pre><code>#include &lt;stdio.h&gt;
+int main(void)
+{
+    char s[]="abc";
+    s[1]='X';
+    printf("%s\n", s);
+    return 0;
+}</code></pre><p class="q"><span class="en">8.</span> 写出下面程序的运行结果。</p><pre><code>#include &lt;stdio.h&gt;
+struct S { int a, b; };
+int main(void)
+{
+    struct S s={2,3};
+    printf("%d\n", s.a*s.b);
+    return 0;
+}</code></pre><h3 id="sec-6">五、程序填空题（每空 <span class="en">1</span> 分，共 <span class="en">18</span> 空，共 <span class="en">18</span> 分）</h3><p class="q"><span class="en">1.</span> 下面程序求 <span class="en">1</span>~<span class="en">100</span> 中奇数平方和，请填空。</p><pre><code>#include &lt;stdio.h&gt;
+int main(void)
+{
+    int s=0, i;
+    for (i=1; __________; i+=2) s+=__________;
+    printf("%d\n", __________);
+    return 0;
+}</code></pre><p class="q"><span class="en">2.</span> 下面程序判断 <span class="en">n</span> 是否为完全平方数，请填空。</p><pre><code>#include &lt;stdio.h&gt;
+int main(void)
+{
+    int n=36, i, flag=0;
+    for (i=1; __________; i++)
+        if (__________) { flag=1; break; }
+    printf("%d\n", __________);
+    return 0;
+}</code></pre><p class="q"><span class="en">3.</span> 下面程序求二维数组每列元素之和，请填空。</p><pre><code>#include &lt;stdio.h&gt;
+int main(void)
+{
+    int a[2][3]={{1,2,3},{4,5,6}}, i, j, s;
+    for (j=0; __________; j++) {
+        s=0;
+        for (i=0; i&lt;2; i++) s+=__________;
+        printf("%d ", __________);
+    }
+    return 0;
+}</code></pre><p class="q"><span class="en">4.</span> 下面程序把字符串右移一位（最后字符移到最前），请填空。</p><pre><code>#include &lt;stdio.h&gt;
+int main(void)
+{
+    char s[]="abcde", t;
+    int i;
+    t=__________;
+    for (i=4; __________; i--) s[i]=s[i-1];
+    s[0]=__________;
+    puts(s);
+    return 0;
+}</code></pre><p class="q"><span class="en">5.</span> 下面程序用指针求数组最大值，请填空。</p><pre><code>#include &lt;stdio.h&gt;
+int main(void)
+{
+    int a[5]={3,7,2,9,4}, *p=a, max=*p;
+    while (p&lt;a+5) {
+        if (__________) max=*p;
+        __________;
+    }
+    printf("%d\n", max);
+    return 0;
+}</code></pre><p class="q"><span class="en">6.</span> 下面程序统计 <span class="en">1</span>~<span class="en">100</span> 中素数的个数，请填空。</p><pre><code>#include &lt;stdio.h&gt;
+int main(void)
+{
+    int i, j, n=0;
+    for (i=2; i&lt;=100; i++) {
+        for (j=2; __________; j++)
+            if (i%j==0) break;
+        if (__________) n++;
+    }
+    printf("%d\n", n);
+    return 0;
+}</code></pre><p class="q"><span class="en">7.</span> 下面程序统计不及格学生人数，请填空。</p><pre><code>#include &lt;stdio.h&gt;
+struct Stu { int score; };
+int main(void)
+{
+    struct Stu s[3]={{58},{90},{46}};
+    int i, n=0;
+    for (i=0; i&lt;3; i++)
+        if (__________) __________;
+    printf("%d\n", n);
+    return 0;
+}</code></pre><h3 id="sec-7">参考答案与评分细则</h3><h4 id="sec-8">一、单项选择题（每小题 <span class="en">2</span> 分，共 <span class="en">30</span> 分）</h4><p class="ans"><span class="en">1.B</span>  <span class="en">2.A</span>  <span class="en">3.A</span>  <span class="en">4.B</span>  <span class="en">5.B</span></p><p class="ans"><span class="en">6.C</span>  <span class="en">7.B</span>  <span class="en">8.C</span>  <span class="en">9.B</span>  <span class="en">10.B</span></p><p class="ans"><span class="en">11.B</span>  <span class="en">12.B</span>  <span class="en">13.B</span>  <span class="en">14.C</span>  <span class="en">15.C</span></p><p class="body">评分：选中正确答案得 <span class="en">2</span> 分；不选、多选或错选均得 <span class="en">0</span> 分。</p><h4 id="sec-9">二、判断对错题（每小题 <span class="en">1</span> 分，共 <span class="en">10</span> 分）</h4><p class="ans"><span class="en">1.</span>对  <span class="en">2.</span>错  <span class="en">3.</span>错  <span class="en">4.</span>对  <span class="en">5.</span>对</p><p class="ans"><span class="en">6.</span>错  <span class="en">7.</span>对  <span class="en">8.</span>对  <span class="en">9.</span>对  <span class="en">10.</span>对</p><p class="body">评分：判断正确得 <span class="en">1</span> 分，错误或未答得 <span class="en">0</span> 分。</p><h4 id="sec-10">三、填空题（每空 <span class="en">1</span> 分，共 <span class="en">10</span> 分）</h4><p class="q"><span class="en">1.</span> <span class="en">0</span></p><p class="q"><span class="en">2.</span> <span class="en">97</span></p><p class="q"><span class="en">3.</span> <span class="en">&amp;a[0]</span>（或 <span class="en">a</span>）</p><p class="q"><span class="en">4.</span> <span class="en">1</span></p><p class="q"><span class="en">5.</span> <span class="en">x&lt;=0</span></p><p class="q"><span class="en">6.</span> 指针参数（地址参数）</p><p class="q"><span class="en">7.</span> <span class="en">a[2]</span></p><p class="q"><span class="en">8.</span> 变量 <span class="en">a</span> 的地址（或 <span class="en">int</span> <span class="en">*</span> 型地址）</p><p class="q"><span class="en">9.</span> <span class="en">.</span></p><p class="q"><span class="en">10.</span> 避免运算符优先级错误</p><p class="body">评分：每空 <span class="en">1</span> 分；语义正确即可得分，等价写法同样得分。</p><h4 id="sec-11">四、程序运行结果题（每小题 <span class="en">4</span> 分，共 <span class="en">32</span> 分）</h4><p class="q"><span class="en">1.</span> <span class="en">4</span> <span class="en">3</span></p><p class="q"><span class="en">2.</span> <span class="en">5</span> <span class="en">3</span></p><p class="q"><span class="en">3.</span> <span class="en">a</span></p><p class="q"><span class="en">4.</span> <span class="en">1</span> <span class="en">2</span> <span class="en">3</span> <span class="en">6</span></p><p class="q"><span class="en">5.</span> <span class="en">10</span></p><p class="q"><span class="en">6.</span> <span class="en">2</span></p><p class="q"><span class="en">7.</span> <span class="en">aXc</span></p><p class="q"><span class="en">8.</span> <span class="en">6</span></p><p class="body">评分：输出完全正确得 <span class="en">4</span> 分；结果正确但格式（空格、换行）不完全一致得 <span class="en">2</span> 分；结果错误得 <span class="en">0</span> 分。</p><h4 id="sec-12">五、程序填空题（每空 <span class="en">1</span> 分，共 <span class="en">18</span> 分）</h4><p class="q"><span class="en">1.</span> <span class="en">i&lt;=100</span>（或 <span class="en">i&lt;101</span>）；<span class="en">i*i</span>；<span class="en">s</span></p><p class="q"><span class="en">2.</span> <span class="en">i*i&lt;=n</span>（或 <span class="en">i&lt;=n/i</span>）；<span class="en">i*i==n</span>；<span class="en">flag</span></p><p class="q"><span class="en">3.</span> <span class="en">j&lt;3</span>；<span class="en">a[i][j]</span>；<span class="en">s</span></p><p class="q"><span class="en">4.</span> <span class="en">s[4]</span>（或 <span class="en">s[strlen(s)-1]</span>）；<span class="en">i&gt;0</span>；<span class="en">t</span></p><p class="q"><span class="en">5.</span> <span class="en">*p&gt;max</span>；<span class="en">p++</span>（或 <span class="en">++p</span>）</p><p class="q"><span class="en">6.</span> <span class="en">j*j&lt;=i</span>（或 <span class="en">j&lt;=i/j</span>）；<span class="en">j*j&gt;i</span>（或 <span class="en">j&gt;i/j</span>，或循环正常结束）</p><p class="q"><span class="en">7.</span> <span class="en">s[i].score&lt;60</span>；<span class="en">n++</span>（或 <span class="en">n=n+1</span>）</p><p class="body">评分：每空 <span class="en">1</span> 分。每空给出一种或多种等价写法，考生所填写法只要能使程序功能正确即得分；一行内多个空分别计分。</p>
+</body>
+</html>
