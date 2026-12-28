@@ -48,4 +48,4 @@
 
 - `source1.txt` / `source2.txt` / `source3.txt`：三套练习题逐段提取文本。
 - `questions_raw.txt`：三套题题干汇总。
-- `textbook.pdf`：教材副本（提取失败，保留备查）。
+- [C程序设计第5版](../docs/C程序设计%20%20第5版_谭浩强.pdf)的文本提取失败，原书保存在课程资料目录。

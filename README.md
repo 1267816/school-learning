@@ -2,14 +2,19 @@
 
 记录学校上课学习的相关内容。
 
+[考试时间表](期末复习/考试时间表.md)｜[实验报告](C-language/experiment-report/)｜[教材转写](tools/transcribe/README.md)｜[下学期课表](26计算机内招大一下学期课表.xlsx)
+
 ## 目录
 
 | 目录 | 内容 |
 | --- | --- |
-| `C-language/` | C 语言课的课件、实验指导与实验代码 |
-| `advanced-mathematics/` | 高等数学的课件与笔记 |
-| `linear-algebra/` | 线性代数的课件与笔记 |
-| `期末复习/` | 期末总复习的入口：三档科目、各科资料索引、待填的考试信息 |
+| [计算机导论](Introduction-to-computer-science/) | [MySQL教程](Introduction-to-computer-science/MySQL使用教程.md) |
+| [大学英语](English1/) | [口试讲稿和成品](English1/口试/)、[幻灯片源文件](English1/题2口试PPT/) |
+| [跨文化沟通](Area-studies-Intercultural-communication/) | [小组展示](Area-studies-Intercultural-communication/小组展示/)、[考试题型](Area-studies-Intercultural-communication/期末复习/期末考试题型.md)、[期末题库](Area-studies-Intercultural-communication/questionbank-final/) |
+| [C-language](C-language/) | C语言课件、实验指导与实验代码 |
+| [advanced-mathematics](advanced-mathematics/) | 高等数学的课件与笔记 |
+| [linear-algebra](linear-algebra/) | 线性代数的课件与笔记 |
+| [期末复习](期末复习/) | 期末总复习的入口：三档科目、各科资料索引、待填的考试信息 |
 
 ## 目录约定
 
@@ -30,7 +35,7 @@
 
 ### 源码编码：保持 ANSI（GBK），不要另存为 UTF-8
 
-`C-language/` 里的 `.c` 文件是在教室电脑上用 Dev-C++ 5.11 写的，它默认按系统的 ANSI 代码页
+[C-language](C-language/) 里的 `.c` 文件是在教室电脑上用 Dev-C++ 5.11 写的，它默认按系统的 ANSI 代码页
 保存（简体中文 Windows 就是 GBK），所以中文注释在文件里是 GBK 字节。
 
 - **在家用 VS Code 打开时显示乱码是正常的**：VS Code 默认按 UTF-8 解码。点右下角状态栏的
